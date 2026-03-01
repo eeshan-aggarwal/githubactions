@@ -1,0 +1,16 @@
+name: Hello from Eeshan
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say hello from user
+        run: echo "Hello from Eeshan"
+
+      - name: Say hello to username
+        run: echo "Hello ${{ github.actor }}""Hello to $USER"
